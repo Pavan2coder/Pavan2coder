@@ -1,322 +1,137 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050505,50:0B1220,100:00F7FF&text=ATHAVA%20SRI%20PAVAN&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20FULL%20STACK%20%7C%20BUILDER&descAlignY=60&descSize=18&animation=fadeIn" width="100%"/>
+<img src="./assets/arc-reactor.svg" width="230" alt="ARC Reactor"/>
 
-<br>
+# `J.A.R.V.I.S. // ATHAVA SRI PAVAN`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=900&height=70&lines=Building+full-stack%2C+machine+learning%2C+and+AI+systems...;Turning+ideas+into+real-world+products...;Exploring+AI+Agents%2C+RAG%2C+and+Computer+Vision...;Writing+code.+Breaking+things.+Fixing+things.;Always+learning.+Always+building.;Welcome+to+my+GitHub+%E2%9A%A1"/>
+### `PERSONAL AI SYSTEM // DEVELOPER // BUILDER`
 
-<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=16&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=650&lines=SYSTEM+ONLINE...;WELCOME+BACK%2C+PAVAN.;BUILDING+INTELLIGENT+SYSTEMS.;AI+%7C+FULL+STACK+%7C+ENGINEERING" />
 
-<img src="https://komarev.com/ghpvc/?username=Pavan2coder&style=for-the-badge&color=00F7FF&label=PROFILE+VIEWS"/>
+<br/>
+
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00E5FF?style=for-the-badge&logo=statuspage&logoColor=black"/>
+<img src="https://img.shields.io/badge/CORE-ACTIVE-00E5FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/IDENTITY-VERIFIED-00E5FF?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<div align="center">
-
-
-</div>
-
-# 👋 HI, I'M PAVAN
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2200&pause=700&color=8B5CF6&center=true&vCenter=true&width=800&height=50&lines=CSE+Student+%E2%80%A2+Developer+%E2%80%A2+Builder+%E2%80%A2+Explorer;AI%2FML+%E2%80%A2+Full-Stack+%E2%80%A2+Cloud+%E2%80%A2+Automation;Learning+today.+Building+tomorrow."/>
-
-</div>
-
-<p align="center">
-
-</p>
-
-<div align="center">
-
-
-</div>
-
----
-
-# 🌐 SOCIALS
-
-<div align="center">
-
-<a href="https://linkedin.com/in/sri-pavan-athava">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://mastodon.social/@Pavan">
-<img src="https://img.shields.io/badge/Mastodon-Follow-6364FF?style=for-the-badge&logo=mastodon&logoColor=white"/>
-</a>
-
-<a href="mailto:sripavan472006@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Pavan2coder">
-<img src="https://img.shields.io/badge/GitHub-Pavan2coder-111111?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-
-
-<<<<<<< HEAD
-# 💻 TECH STACK
-=======
-#                                                            TECH STACK
->>>>>>> b3ec944dc7d9dee5a746da5947257d06d8124353
-
-## 🧠 LANGUAGES
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-
-</p>
-
-## 🎨 FRONTEND
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Angular.js-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-
-</p>
-
-## ⚙️ BACKEND
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white"/>
-<img src="https://img.shields.io/badge/PNPM-F69220?style=for-the-badge&logo=pnpm&logoColor=black"/>
-<img src="https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white"/>
-
-</p>
-
-## 🤖 AI / MACHINE LEARNING
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-
-
-
-## 🗄️ DATABASES
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-
-</p>
-
-## ☁️ CLOUD & DEPLOYMENT
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
-<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-
-</p>
-
-## 🛠️ TOOLS & DEVELOPMENT
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-<img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white"/>
-
-</p>
-
-## 🎨 CREATIVE TOOLS
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Adobe_Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white"/>
-<img src="https://img.shields.io/badge/Lightroom_Classic-31A8FF?style=for-the-badge&logo=adobelightroomclassic&logoColor=white"/>
-<img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
-<img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-
-</p>
-
----
-
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=1800&pause=600&color=00F7FF&center=true&vCenter=true&width=850&height=60&lines=%3E+BUILDING...;%3E+TRAINING...;%3E+DEPLOYING...;%3E+DEBUGGING...;%3E+SHIPPING...;%3E+SYSTEM+ONLINE+%E2%97%8F"/>
-
-</div>
-
----
-
-# 🧬 DEVELOPER DNA
-
-<div align="center">
-
-<pre>
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║  AI / ML              ████████████████████░░    EXPLORE      ║
-║  FULL STACK           ███████████████████░░░    BUILD        ║
-║  BACKEND              █████████████████░░░░░    BUILD        ║
-║  COMPUTER VISION      ███████████████░░░░░░░    EXPLORE      ║
-║  CLOUD                █████████████░░░░░░░░░    LEARN        ║
-║  SYSTEM DESIGN        ███████████░░░░░░░░░░░    LEARN        ║
-║  OPEN SOURCE          ██████████░░░░░░░░░░░░    CONTRIBUTE   ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-</pre>
-
-</div>
-
-
----
-
-
-
-
-# 📊 GITHUB STATS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pavan2coder&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=00F7FF&icon_color=00F7FF&text_color=FFFFFF"/>
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=Pavan2coder&theme=dark&hide_border=true&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888"/>
-
-<br><br>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pavan2coder&layout=compact&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF&langs_count=10"/>
-
-</div>
-
----
-
----
-
-<<<<<<< HEAD
-# 🐍 CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Pavan2coder/Pavan2coder/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
-
-</div>
-
----
-
-# MISSION
-
-<div align="center">
-
-<pre>
-╔══════════════════════════════════════════════════════════════╗
-║                                                              ║
-║  [████████████████████░░░░░░]  BUILD BETTER PRODUCTS        ║
-║                                                              ║
-║  [██████████████████░░░░░░░░]  GO DEEPER INTO AI            ║
-║                                                              ║
-║  [████████████████░░░░░░░░░░]  MASTER SYSTEM DESIGN         ║
-║                                                              ║
-║  [██████████████░░░░░░░░░░░░]  OPEN SOURCE                  ║
-║                                                              ║
-║  [████████████░░░░░░░░░░░░░░]  SHIP REAL-WORLD PRODUCTS     ║
-║                                                              ║
-╚══════════════════════════════════════════════════════════════╝
-</pre>
-
-</div>
-
----
-
-# 💭 ENGINEERING PHILOSOPHY
-=======
-# ENGINEERING PHILOSOPHY
->>>>>>> b3ec944dc7d9dee5a746da5947257d06d8124353
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=8B5CF6&center=true&vCenter=true&width=800&height=50&lines=Learn+%E2%86%92+Build+%E2%86%92+Fail+%E2%86%92+Debug+%E2%86%92+Understand;Improve+%E2%86%92+Ship+%E2%86%92+Repeat+%E2%99%BE%EF%B8%8F"/>
-
-<br>
-
-
-</div>
-
----
-
-# CONNECT WITH ME
+## ◈ 01 // IDENTITY PROFILE
+
+```yaml
+SYSTEM_NAME   : J.A.R.V.I.S.
+USER          : ATHAVA SRI PAVAN
+DESIGNATION   : AI & FULL STACK DEVELOPER
+STATUS        : BUILDING
+PRIMARY_FOCUS : Artificial Intelligence
+                Machine Learning
+                Full Stack Engineering
+MISSION       : Turning ideas into intelligent systems
+```
+
+> "Sometimes you gotta run before you can walk."
+
+## ◈ 02 // CONNECTED CHANNELS
 
 <div align="center">
 
 <a href="https://github.com/Pavan2coder">
-<img src="https://img.shields.io/badge/GitHub-Pavan2coder-111111?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-00BFFF?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/EMAIL-00E5FF?style=for-the-badge&logo=gmail&logoColor=black"/>
 </a>
 
-<a href="https://linkedin.com/in/sri-pavan-athava">
-<img src="https://img.shields.io/badge/LinkedIn-Sri_Pavan_Athava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+</div>
 
-<a href="https://mastodon.social/@Pavan">
-<img src="https://img.shields.io/badge/Mastodon-Pavan-6364FF?style=for-the-badge&logo=mastodon&logoColor=white"/>
-</a>
+## ◈ 03 // CORE TECHNOLOGY MATRIX
 
-<a href="mailto:sripavan472006@gmail.com">
-<img src="https://img.shields.io/badge/Email-sripavan472006%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+### `[01] PROGRAMMING LANGUAGES`
 
-<br><br>
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,php"/>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=Pavan2coder&style=for-the-badge&color=00F7FF&label=PROFILE+VIEWS"/>
+### `[02] FRONTEND INTERFACE`
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,angular,react,reactnative,nextjs,flutter,tailwind"/>
+</p>
+
+### `[03] BACKEND SYSTEMS`
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,jwt,npm"/>
+</p>
+
+### `[04] INTELLIGENCE ENGINE // AI & ML`
+
+<p>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,opencv"/>
+</p>
+
+### `[05] MEMORY CORE // DATABASES`
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,supabase,sqlite,mongodb,postgres"/>
+</p>
+
+### `[06] CLOUD & DEPLOYMENT`
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,gcp,firebase,vercel,docker,oracle"/>
+</p>
+
+### `[07] TOOLS & INTEGRATIONS`
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,arduino,notion,raspberrypi,figma,blender"/>
+</p>
+
+### `[08] CREATIVE SYSTEMS`
+
+<p>
+<img src="https://skillicons.dev/icons?i=photoshop,lightroom,blender,canva,figma"/>
+</p>
+
+---
+
+## ◈ 04 // ACTIVE MISSIONS
+
+| PROJECT | SYSTEM FUNCTION |
+|:---|:---|
+| JARVIS AI | Personal AI assistant |
+| Sign Language AI | Gesture recognition and sign-to-speech |
+| ProjectSphere | Academic project management platform |
+| Unified Vision Pipeline | Gesture, OCR and face recognition |
+
+---
+
+## ◈ 05 // SYSTEM DIAGNOSTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pavan2coder&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=00E5FF&text_color=FFFFFF&bg_color=080D14" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pavan2coder&layout=compact&theme=transparent&hide_border=true&title_color=00E5FF&text_color=FFFFFF&bg_color=080D14" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=Pavan2coder&theme=transparent&hide_border=true&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=00E5FF&dates=AAAAAA&background=080D14" />
+
+</div>
+
+---
+
+## ◈ 06 // ACTIVITY MONITOR
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pavan2coder&bg_color=080D14&color=00E5FF&line=00BFFF&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
@@ -324,14 +139,12 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=900&color=00F7FF&center=true&vCenter=true&width=700&height=50&lines=%3E+SYSTEM+ONLINE+%E2%97%8F;%3E+READY+TO+BUILD+%F0%9F%9A%80;%3E+SEE+YOU+IN+THE+NEXT+COMMIT+%E2%9A%A1"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D14,50:003B55,100:00E5FF&height=100&section=footer"/>
 
-<br><br>
+### `J.A.R.V.I.S. SYSTEM STANDBY`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:00F7FF,50:111827,100:050505&section=footer" width="100%"/>
+**Designed & Engineered by ATHAVA SRI PAVAN**
 
-### ⚡ BUILD • BREAK • LEARN • SHIP ⚡
-
-<sub>Designed & built by Athava Sri Pavan</sub>
+<sub>ALL SYSTEMS OPERATIONAL // END OF TRANSMISSION</sub>
 
 </div>
